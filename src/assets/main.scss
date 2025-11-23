@@ -1,0 +1,40 @@
+@use 'element-plus/theme-chalk/src/message.scss';
+@use 'element-plus/theme-chalk/src/message-box.scss';
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+:root {
+  --amz-nav-bg: #232f3e;
+  --amz-nav-hover: #37475a;
+  --amz-yellow: #ffd814;
+  --amz-orange: #f08804;
+  --amz-text-main: #0f1111;
+  --amz-link: #007185;
+  --amz-bg-gray: #eaeded;
+  --el-color-primary: #232f3e;
+}
+
+body, html, #app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--amz-bg-gray);
+  color: var(--amz-text-main);
+}
+
+/* 覆盖 Element Plus 样式 */
+.el-button--primary {
+  background-color: var(--amz-yellow) !important;
+  border-color: #fcd200 !important;
+  color: #111 !important;
+}
+
+.el-button--primary:hover {
+  background-color: #f7ca00 !important;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: #ccc; border-radius: 3px; }
